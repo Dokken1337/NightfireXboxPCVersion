@@ -1,5 +1,14 @@
 # Changelog
 
+## v2.0.0 (2026-12-07)
+- Driving missions: uncapped frame rate at the normal speed, ported from TGP482's NightFire port (MIT licence): the
+  cars, the AI, the weapons, the cameras, the timers and the collisions step by real time, and cutscenes and movies are
+  drawn smoothly between their own steps. Frame Cap sets it.
+- Driving missions: the pause screen (Mission, Objectives, Controls, Score), its questions and Mission Failed in the
+  Modern look, by keys, controller and mouse.
+- Driving missions: PC Settings from the pause screen (Options).
+- Driving missions: slow motion while the weapon wheel is open (the Wheel Slow Motion setting).
+
 ## v1.7 (2026-12-07)
 - Menus: the key hints at the bottom are buttons, lists follow the pointer faster, and a double click no longer
   chooses on the page it opens. Multiplayer and the driving missions' pause and Mission Failed menus have a mouse

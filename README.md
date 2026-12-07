@@ -13,7 +13,7 @@ quality-of-life features added on top.
 
 ## Download and setup
 
-1. Download `NightfireXboxPC-v1.7.zip` from the [Releases](../../releases) page and unzip it anywhere.
+1. Download `NightfireXboxPC-v2.0.0.zip` from the [Releases](../../releases) page and unzip it anywhere.
 2. Put your disc image in the `assets` folder, for example `assets\007 - Nightfire (USA).iso`.
 3. Start **`Nightfire Launcher.exe`** (or `Nightfire.exe`).
 4. The first start compiles the game code from your disc. This takes a few minutes and happens only once (and again
@@ -26,9 +26,22 @@ compiler are included in the zip.
 
 ## Features
 
-### New in v1.7: menus that work fully with the mouse
+### New in v2.0.0: the driving missions
+- **Uncapped frame rate while driving.** All five driving missions run at 120, 144, 240 fps or more at their normal
+  speed, with smooth cutscenes and movies. Ported from
+  [TGP482's NightFire port](https://github.com/TGP482/007Nightfire-XBERecomp).
+- **Modern driving menus.** The pause screen and Mission Failed match the rest of the game: the mission, its objectives
+  and hint, the controls with your own keys, and the score.
+- **PC Settings while driving**, from the pause screen's Options.
+- **Slow motion** while the weapon wheel is open in the car, with the same setting as on foot.
+
+| Driving pause screen | Controls |
+|---|---|
+| ![Driving pause screen](docs/screenshots/driving-pause.png) | ![Driving controls](docs/screenshots/driving-controls.png) |
+
+### From v1.7: menus that work fully with the mouse
 - **Every menu is clickable.** The key hints at the bottom (Select, Back, Change and so on) are buttons, long lists
-  follow the pointer quickly, and multiplayer and the driving missions' pause menu have a pointer too.
+  follow the pointer quickly, and multiplayer has a pointer too.
 - **PC Settings is steady.** Keys, controller and mouse always land on the row you see, a change is made and saved at
   once, and sliders can be dragged. Display mode and resolution wait for Enter.
 - The driving hints say "Press" for a mouse button or a key, and the Controls tab names the right buttons on a
@@ -38,8 +51,7 @@ compiler are included in the zip.
 Ported from [TGP482's NightFire port](https://github.com/TGP482/007Nightfire-XBERecomp) and wired into this
 version's PC Settings and F1 window:
 - **Uncapped frame rate.** The game steps by real time, so it keeps its normal speed at 120, 144, 240 fps or more,
-  with fixes for everything that counted 60 fps frames. Frame Cap goes from 30 to 360 or Unlimited. (The driving
-  missions stay at the console's rate.)
+  with fixes for everything that counted 60 fps frames. Frame Cap goes from 30 to 360 or Unlimited.
 - **Ambient occlusion** (SSAO or GTAO): soft shadows where surfaces meet, fading out with the game's fog.
 - **HDR10** on a display with Windows HDR on, and **5.1 surround** sound.
 - **Texture packs:** images in `textures\replacement` replace the game's own; Dump Textures saves the originals
@@ -54,7 +66,7 @@ version's PC Settings and F1 window:
 The whole single-player front end and the pause screen are redrawn in a clean, modern style inspired by the PS2 PC
 port, and the mouse can point and click everywhere. That covers the title, main menu, codename, difficulty and
 mission select, the dossier, the pause screen with all four tabs, the Codenames pages, the mission failed, results
-and bonus screens, and the credits. Multiplayer and the driving missions' own menus keep the game's original look.
+and bonus screens, and the credits. The driving missions' pause screen and Mission Failed too. Multiplayer keeps the game's original look.
 
 | Main menu | Mission select |
 |---|---|
@@ -137,11 +149,11 @@ All keys can be changed in the F1 window.
 
 ---
 
-## Changes in v1.7
+## Changes in v2.0.0
 See [CHANGELOG.md](CHANGELOG.md). Highlights:
-- Every menu works with the mouse, the key hints at the bottom included.
-- PC Settings rebuilt: no more skipped rows, and changes are saved at once.
-- Several input fixes around the F1 window and the menus.
+- Uncapped frame rate in the driving missions.
+- Modern pause screen and Mission Failed while driving, with PC Settings.
+- Slow motion for the car's weapon wheel.
 
 ---
 
@@ -149,9 +161,14 @@ See [CHANGELOG.md](CHANGELOG.md). Highlights:
 - Based on Harry's (hk21x) [nightfire-recomp](https://github.com/hk21x/nightfire-recomp), the static
   recompilation of the Xbox version, built on TGP482's XboxXBE-Recomp toolkit. Its licence is in
   [`licenses/nightfire-recomp-LICENSE.txt`](licenses/nightfire-recomp-LICENSE.txt).
-- The v1.6 features are ported from TGP482's
+- The v1.6 features and v2.0's driving frame rate are ported from TGP482's
   [007Nightfire-XBERecomp](https://github.com/TGP482/007Nightfire-XBERecomp) (MIT):
   [`licenses/TGP482-007Nightfire-XBERecomp-LICENSE.txt`](licenses/TGP482-007Nightfire-XBERecomp-LICENSE.txt).
+- Aim down sights, the weapon wheel and the Modern menu design follow Jeffsteelflex's
+  [nightfire-port](https://github.com/Jeffsteelflex/nightfire-port), the PC port of the PS2 version.
+- [NightfireResearch](https://github.com/NightfireResearch) for
+  [nightfire-cxbx](https://github.com/NightfireResearch/nightfire-cxbx): its decompilation of the Xbox version was the
+  reference for many of the game's structures and addresses.
 - Third-party parts of the toolkit: [`licenses/THIRD_PARTY.txt`](licenses/THIRD_PARTY.txt).
 - Menu font: Rajdhani (SIL Open Font License): [`licenses/Rajdhani-OFL.txt`](licenses/Rajdhani-OFL.txt).
 - This repository: [MIT](LICENSE).
