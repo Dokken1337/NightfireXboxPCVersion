@@ -1,5 +1,21 @@
 # Changelog
 
+## v1.7 (2026-12-07)
+- Menus: the key hints at the bottom are buttons, lists follow the pointer faster, and a double click no longer
+  chooses on the page it opens. Multiplayer and the driving missions' pause and Mission Failed menus have a mouse
+  pointer, in the game's own look.
+- PC Settings: up and down skipped rows or jumped (v1.6's 22 rows overlapped on the game's page), and Back threw the
+  changes away. The page now takes its input itself; a change is made and saved at once, sliders can be dragged, and
+  the display mode and resolution are applied with Enter or on leaving the page.
+- Escape goes back in the menus under the main menu.
+- Driving: the hints say "Press" instead of "Pull" for a mouse button or a key. The pause's Controls tab showed the
+  car's keys on a mounted gun (W for Fire); it shows the mouse buttons now.
+- Driving, other languages' discs: the hint plates D and H are the right trigger, not Black and White.
+- Fixed: Enter, clicks and the wheel in the F1 window also worked the menu behind it.
+- Fixed: a right click in another program went back in the game's menus.
+- Fixed: the key that closed a page or the F1 window could act on the next page too.
+- Fixed: the pause screen named one difficulty too high (Agent as 00 Agent).
+
 ## v1.6 (2026-11-21)
 Ported from TGP482's NightFire port (MIT licence), and added to PC Settings and the F1 window:
 - Uncapped frame rate: the game steps by real time, so it keeps its normal speed at 120, 144, 240 fps or more. The

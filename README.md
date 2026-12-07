@@ -13,7 +13,7 @@ quality-of-life features added on top.
 
 ## Download and setup
 
-1. Download `NightfireXboxPC-v1.6.zip` from the [Releases](../../releases) page and unzip it anywhere.
+1. Download `NightfireXboxPC-v1.7.zip` from the [Releases](../../releases) page and unzip it anywhere.
 2. Put your disc image in the `assets` folder, for example `assets\007 - Nightfire (USA).iso`.
 3. Start **`Nightfire Launcher.exe`** (or `Nightfire.exe`).
 4. The first start compiles the game code from your disc. This takes a few minutes and happens only once (and again
@@ -26,7 +26,15 @@ compiler are included in the zip.
 
 ## Features
 
-### New in v1.6: high frame rate, ambient occlusion, HDR, surround, texture packs, gyro
+### New in v1.7: menus that work fully with the mouse
+- **Every menu is clickable.** The key hints at the bottom (Select, Back, Change and so on) are buttons, long lists
+  follow the pointer quickly, and multiplayer and the driving missions' pause menu have a pointer too.
+- **PC Settings is steady.** Keys, controller and mouse always land on the row you see, a change is made and saved at
+  once, and sliders can be dragged. Display mode and resolution wait for Enter.
+- The driving hints say "Press" for a mouse button or a key, and the Controls tab names the right buttons on a
+  mounted gun.
+
+### From v1.6: high frame rate, ambient occlusion, HDR, surround, texture packs, gyro
 Ported from [TGP482's NightFire port](https://github.com/TGP482/007Nightfire-XBERecomp) and wired into this
 version's PC Settings and F1 window:
 - **Uncapped frame rate.** The game steps by real time, so it keeps its normal speed at 120, 144, 240 fps or more,
@@ -129,11 +137,11 @@ All keys can be changed in the F1 window.
 
 ---
 
-## Changes in v1.6
+## Changes in v1.7
 See [CHANGELOG.md](CHANGELOG.md). Highlights:
-- Uncapped frame rate with the game at its normal speed.
-- Ambient occlusion (SSAO / GTAO), HDR10, 5.1 surround, texture packs and dumping, gyro aiming.
-- PC Settings scrolls, with rows for all of the above.
+- Every menu works with the mouse, the key hints at the bottom included.
+- PC Settings rebuilt: no more skipped rows, and changes are saved at once.
+- Several input fixes around the F1 window and the menus.
 
 ---
 
